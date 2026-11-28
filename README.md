@@ -1,6 +1,6 @@
 # PetStore Responsive UI
 
-A high-performance responsive web application for professional pet services and retail. This project focuses on high-fidelity visual presentation and seamless user interaction across all device platforms.
+A responsive web application for professional pet services and retail. This project focuses on high-fidelity visual presentation and seamless user interaction across all device platforms.
 
 ## Business Value
 
