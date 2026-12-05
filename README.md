@@ -13,7 +13,9 @@ A responsive storefront for a fictional pet shop: hero, service and product sect
 
 ## Honest notes
 
-paws'n Play is a fictional shop and this is a design demo, not a live store. The page says so in a strip at the top. The products, prices, testimonials and the phone number are sample content, and the phone number is a reserved 555 placeholder. The forms do not submit anywhere. The hero photograph is a placeholder pulled from a stock image search, not licensed artwork.
+paws'n Play is a fictional shop and this is a design demo, not a live store. The page says so in a strip at the top and again in the footer. Products, prices, testimonials and the four team members are sample content. The forms do not submit anywhere and no message is sent. The footer carries no phone number or address, only a note that the page is a demo. The hero photograph is a placeholder from a stock image search, not licensed artwork; the product, service, team and blog panels are CSS gradients drawn for this page.
+
+The original template shipped with leftover landscaping branding - the page title, footer heading and a footer list of lawn-care services and a placeholder phone number. Those are gone; the footer now lists what this shop actually sells.
 
 ## Run it locally
 
