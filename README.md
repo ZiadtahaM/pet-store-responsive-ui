@@ -1,35 +1,24 @@
-# PetStore Responsive UI
+# paws'n Play - pet store storefront
 
-A responsive web application for professional pet services and retail. This project focuses on high-fidelity visual presentation and seamless user interaction across all device platforms.
+**Live demo:** https://ziadtaham.github.io/pet-store-responsive-ui/
 
-## Business Value
+A responsive storefront for a fictional pet shop: hero, service and product sections, a testimonial block, a newsletter form and a footer with contact details. Plain HTML and CSS with Font Awesome icons. No build step, no dependencies.
 
-PetStore Responsive UI is designed to elevate the digital presence of pet-centric businesses:
-* Visual Authority: A premium, clean aesthetic that establishes brand trust and reliability.
-* Customer Accessibility: Fully responsive architecture ensuring service discovery on any device.
-* Market Readiness: A professional interface designed to improve customer engagement and conversion.
+## What is on the page
 
-## Technical Specifications
+- Hero with navigation and a shop call to action
+- Service and product cards in a responsive grid
+- Testimonials, newsletter signup and footer
+- Layouts for desktop, tablet and phone widths
 
-The project leverages modern web development standards for speed and reliability:
-* Fluid Layout Architecture: Implements advanced CSS techniques for consistent UI delivery across desktop and mobile.
-* Performance Centric: Minimal overhead and efficient asset management for rapid initial load times.
-* High-Fidelity Design: Precise implementation of visual elements to ensure a premium user experience.
+## Honest notes
 
-## Stack
+paws'n Play is a fictional shop and this is a design demo, not a live store. The page says so in a strip at the top. The products, prices, testimonials and the phone number are sample content, and the phone number is a reserved 555 placeholder. The forms do not submit anywhere.
 
-* Frontend: HTML5, CSS3
-* Layout: Responsive Grid / Flexbox
+## Run it locally
 
-## Visuals
+Open `index.html` in a browser, or serve the folder with `npx serve .`. There is nothing to install.
 
-![PetStore UI Preview](Screenshot%202025-07-26%20200315.png)
+## Tech
 
-## Setup
-
-1. Clone the repository.
-2. Open index.html in a web browser.
-
----
-
-Professional digital presence for modern pet-centric businesses.
+HTML5, CSS3 (grid and flexbox), Font Awesome from CDN.
