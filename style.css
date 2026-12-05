@@ -777,3 +777,15 @@ button:hover {
   .herocontent h1 { color: #fff; text-shadow: 0 2px 20px rgba(0,0,0,.45); }
   .herocontent p { color: #e6eefb; }
 }
+
+/* Header readability over the hero photograph at every width */
+.navbar {
+  background: rgba(8,18,34,.55);
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  padding: 12px 18px;
+}
+.logo, .nav-links a { color: #fff; }
+@media (max-width: 860px) {
+  .navbar { background: #0b1b33; padding: 12px 14px; }
+}
