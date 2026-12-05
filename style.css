@@ -865,3 +865,7 @@ button:hover {
 @media (max-width: 766px) {
   .coulmn2 { flex-basis: 100%; width: 100%; }
 }
+
+/* blog art panel (replaces unlicensed stock photo) */
+.blog-art{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:260px;border-radius:14px;background:linear-gradient(135deg,#f59e0b,#ec4899);color:#fff;font-weight:700;letter-spacing:.4px;text-transform:uppercase;font-size:13px}
+.blog-art i{font-size:56px}

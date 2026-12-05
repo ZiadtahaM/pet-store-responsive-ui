@@ -14,7 +14,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
-    <title>EcoSculp</title>
+    <title>paws'n Play - Pet Store Demo</title>
   </head>
 
   <body>
@@ -25,11 +25,11 @@
            <i class="fas fa-paw"></i>paws'n Play
             </div>
             <ul class="nav-links">
-              <li><a href="#">shop</a></li>
-              <li><a href="#"> services</a></li>
-              <li><a href="#">about us</a></li>
-              <li><a href="#">Blog</a></li>
-              <li><a href="#">Contact</a></li>
+              <li><a href="#products">shop</a></li>
+              <li><a href="#services">services</a></li>
+              <li><a href="#about">about us</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="nav-buttons">
               <button class="nav-btn">
@@ -58,7 +58,7 @@
 
       <main>
        
-          <div class="shop-section">
+          <div class="shop-section" id="products">
         <div class="container">    <i class="fas fa-paw"></i>
             <h2 class="border-bottom">shop</h2>
             <h1>Featured products</h1>
@@ -108,7 +108,7 @@
           </div>
         </div>
 
-        <div class="services-section">
+        <div class="services-section" id="services">
           <div class="container">
             <div class="service-header">
               <i class="fas fa-paw"></i>
@@ -171,7 +171,7 @@
 
           </div>
         </div>
-        <div class="about-us-section">
+        <div class="about-us-section" id="about">
         <div class="container">   <div class="about-us-header">
        <i class="fas fa-paw"></i>
             <h3>about us</h3>
@@ -194,7 +194,7 @@
             </div>
           </div></div>
         </div>
-        <div class="our-team">
+        <div class="our-team" id="team">
        <div class="container">   <div class="our-team-header">
          <i class="fas fa-paw"></i>
             <h3>our team</h3>
@@ -246,7 +246,7 @@
             </div>
           </div></div>
         </div>
-        <div class="our-blog-section">
+        <div class="our-blog-section" id="blog">
         <div class="container">  <div class="our-blog-header">
         <i class="fas fa-paw"></i>
             <h3>blog</h3>
@@ -254,15 +254,12 @@
           <div class="our-blog-flex-container">
             <div class="row">
               <div class="coulmnn">
-                <img
-                  src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.mdNCGV0H8cwHR9OkG7w2tQHaE7%3Fpid%3DApi&f=1&ipt=2fcf286934d395c79664bf86e8bfabbc012bacce74a2a95156d82bef6e96633c&ipo=images"
-                  alt=""
-                />
+                <div class="blog-art"><i class="fas fa-store"></i><span>Behind the counter</span></div>
               </div>
-              <div class="coulmnn"><h3>How the shop runs</h3><p>A small team, a short list of products we actually stand behind, and a groomer who books by appointment so no animal waits in a cage. Walk-ins are welcome for food and supplies.</p><h5>What is next</h5><p>A second grooming room and a proper delivery window for the neighbourhood.</p><button class="read-more-btn">
+              <div class="coulmnn"><h3>How the shop runs</h3><p>A small team, a short list of products we actually stand behind, and a groomer who books by appointment so no animal waits in a cage. Walk-ins are welcome for food and supplies.</p><h5>What is next</h5><p>A second grooming room and a proper delivery window for the neighbourhood.</p><a class="read-more-btn" href="https://github.com/ZiadtahaM/pet-store-responsive-ui#readme" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;">
                 <i class="fas fa-book-open"></i>
-                Read More
-              </button></div>
+                How this was built
+              </a></div>
             </div>
           </div></div>
         </div>
@@ -271,60 +268,58 @@
             <div class="footer-content">
               <div class="footer-section">
                 <div class="footer-logo">
-                  <h3>EcoSculp</h3>
+                  <h3>paws'n Play</h3>
                   <p>
-                    Creating beautiful, sustainable outdoor spaces that bring
-                    your vision to life.
+                    Food, grooming, walking and supplies for the pets who run
+                    your house. This is a demo storefront built to show the
+                    layout and interactions - it is not a real shop.
                   </p>
                 </div>
                 <div class="social-links">
-                  <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                  <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                  <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-facebook"></i></a>
+                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-twitter"></i></a>
+                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-instagram"></i></a>
+                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-linkedin"></i></a>
                 </div>
+              </div>
+
+              <div class="footer-section">
+                <h4>Shop</h4>
+                <ul class="footer-links">
+                  <li><a href="#products">Dog food</a></li>
+                  <li><a href="#products">Cat food</a></li>
+                  <li><a href="#products">Treats</a></li>
+                  <li><a href="#products">Toys</a></li>
+                  <li><a href="#products">Beds &amp; crates</a></li>
+                  <li><a href="#products">Collars &amp; leads</a></li>
+                </ul>
               </div>
 
               <div class="footer-section">
                 <h4>Services</h4>
                 <ul class="footer-links">
-                  <li><a href="#">Lawn Care</a></li>
-                  <li><a href="#">Garden Design</a></li>
-                  <li><a href="#">Tree & Shrub Care</a></li>
-                  <li><a href="#">Water Features</a></li>
-                  <li><a href="#">Irrigation Systems</a></li>
-                  <li><a href="#">Free Consultation</a></li>
+                  <li><a href="#services">Grooming</a></li>
+                  <li><a href="#services">Dog walking</a></li>
+                  <li><a href="#services">Boarding</a></li>
+                  <li><a href="#services">Adoption help</a></li>
+                  <li><a href="#about">About us</a></li>
+                  <li><a href="#team">Our team</a></li>
                 </ul>
               </div>
 
-              <div class="footer-section">
-                <h4>Company</h4>
-                <ul class="footer-links">
-                  <li><a href="#">About Us</a></li>
-                  <li><a href="#">Our Team</a></li>
-                  <li><a href="#">Portfolio</a></li>
-                  <li><a href="#">Testimonials</a></li>
-                  <li><a href="#">Blog</a></li>
-                  <li><a href="#">Contact</a></li>
-                </ul>
-              </div>
-
-              <div class="footer-section">
-                <h4>Contact Info</h4>
+              <div class="footer-section" id="contact">
+                <h4>Contact</h4>
                 <div class="footer-contact">
-                  <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
-                  <p><i class="fa-solid fa-envelope"></i> info@ecosculp.com</p>
-                  <p>
-                    <i class="fa-solid fa-location-dot"></i> 123 Garden Street,
-                    Green Valley, CA 90210
-                  </p>
+                  <p><i class="fa-solid fa-circle-info"></i> Demo storefront - nothing here takes orders or sends messages.</p>
+                  <p><i class="fa-solid fa-code"></i> Built by <a href="https://ziadtaham.github.io/ziad-taha-portfolio/" target="_blank" rel="noopener">Ziad Taha</a></p>
+                  <p><i class="fa-brands fa-github"></i> <a href="https://github.com/ZiadtahaM/pet-store-responsive-ui" target="_blank" rel="noopener">Source on GitHub</a></p>
                 </div>
               </div>
             </div>
 
             <div class="footer-bottom">
               <div class="footer-bottom-content">
-                <p>© 2024 EcoSculp. All rights reserved.</p>
+                <p>&copy; 2026 paws'n Play - demo project. Fictional shop, sample content.</p>
                 <div class="footer-bottom-links">
                   <a href="#">Privacy Policy</a>
                   <a href="#">Terms of Service</a>
