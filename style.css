@@ -846,3 +846,12 @@ button:hover {
 }
 .about-art i { font-size: 42px; }
 .about-art-2 { background: linear-gradient(135deg,#0f766e,#34d399); min-height: 160px; }
+
+/* About: give the art panels a real box instead of the tiny photo slots */
+.about-us-img-container { max-width: 100%; width: 100%; height: auto; display: grid; gap: 14px; }
+.about-us-img-container .img2 { position: static; display: block; }
+.about-art { min-height: 220px; border-radius: 18px; }
+.about-art-2 { min-height: 150px; }
+.about-art span { font-size: 20px; }
+.coulmn2 { width: 100%; align-items: stretch; }
+.about-us-cont-flex { align-items: center; }
