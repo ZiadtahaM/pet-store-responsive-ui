@@ -762,3 +762,18 @@ button:hover {
   .herocontent { position: static; transform: none; padding: 30px 16px 10px; }
   .herocontent h1 { font-size: 2rem; line-height: 1.15; }
 }
+
+/* Mobile hero legibility: solid header bar and a scrim behind the hero copy */
+@media (max-width: 860px) {
+  .navbar { background: #0b1b33; border-radius: 12px; padding: 12px 14px; }
+  .logo, .nav-links a { color: #fff; }
+  .herosection::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(6,15,30,.55), rgba(6,15,30,.35));
+    z-index: 1;
+  }
+  .herosection .container { position: relative; z-index: 2; }
+  .herocontent { z-index: 3; }
+  .herocontent h1 { color: #fff; text-shadow: 0 2px 20px rgba(0,0,0,.45); }
+  .herocontent p { color: #e6eefb; }
+}
