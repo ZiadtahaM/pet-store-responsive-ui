@@ -789,3 +789,30 @@ button:hover {
 @media (max-width: 860px) {
   .navbar { background: #0b1b33; padding: 12px 14px; }
 }
+
+/* Product cards: always-visible captions, distinct art panels instead of three copies of one photo */
+.item-art { height: 180px; display: grid; place-items: center; font-size: 44px; color: #fff; }
+.art-1 { background: linear-gradient(135deg,#1d4ed8,#60a5fa); }
+.art-2 { background: linear-gradient(135deg,#0f766e,#34d399); }
+.art-3 { background: linear-gradient(135deg,#7c3aed,#c084fc); }
+.shop-item { background: #fff; }
+.item-overlay {
+  position: static; transform: none; background: #fff; color: #0b1b33;
+  padding: 16px 18px 18px; text-align: left; display: flex; flex-direction: column; gap: 6px;
+}
+.item-overlay h3 { font-size: 16px; margin: 0; }
+.item-overlay p { margin: 0 0 6px; color: #1d4ed8; font-weight: 800; }
+.add-to-cart {
+  align-self: flex-start; background: #0b1b33; color: #fff; border: none;
+  border-radius: 999px; padding: 9px 18px; font-weight: 700; font-size: 13px; cursor: pointer;
+}
+.add-to-cart:hover { background: #1d4ed8; }
+.shop-section input[type="text"] {
+  padding: 10px 14px; border: 1px solid #dbe3f0; border-radius: 10px; font-size: 14px; min-width: 240px;
+}
+.menu-linkks-cont ul { display: flex; gap: 8px; list-style: none; padding: 0; margin: 14px 0 6px; flex-wrap: wrap; }
+.menu-linkks-cont li {
+  padding: 6px 14px; border: 1px solid #dbe3f0; border-radius: 999px;
+  font-size: 13px; background: #fff; cursor: pointer;
+}
+.menu-linkks-cont li:hover { border-color: #1d4ed8; color: #1d4ed8; }
