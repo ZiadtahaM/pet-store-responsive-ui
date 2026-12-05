@@ -13,7 +13,7 @@ A responsive storefront for a fictional pet shop: hero, service and product sect
 
 ## Honest notes
 
-paws'n Play is a fictional shop and this is a design demo, not a live store. The page says so in a strip at the top. The products, prices, testimonials and the phone number are sample content, and the phone number is a reserved 555 placeholder. The forms do not submit anywhere.
+paws'n Play is a fictional shop and this is a design demo, not a live store. The page says so in a strip at the top. The products, prices, testimonials and the phone number are sample content, and the phone number is a reserved 555 placeholder. The forms do not submit anywhere. The hero photograph is a placeholder pulled from a stock image search, not licensed artwork.
 
 ## Run it locally
 

@@ -746,3 +746,19 @@ button:hover {
     margin: 8px 0;
   }
 }
+/* Mobile: header wraps, links scroll, hero flows instead of overlaying */
+@media (max-width: 860px) {
+  html, body { overflow-x: hidden; }
+  .navbar { flex-wrap: wrap; gap: 12px; padding: 14px 0; }
+  .logo { font-size: 1.15rem; gap: 8px; }
+  .nav-buttons { order: 2; }
+  .nav-links {
+    order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto;
+    gap: 18px; white-space: nowrap; padding-bottom: 4px; scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links li { flex: 0 0 auto; }
+  .herosection { height: auto; min-height: 0; padding-bottom: 24px; }
+  .herocontent { position: static; transform: none; padding: 30px 16px 10px; }
+  .herocontent h1 { font-size: 2rem; line-height: 1.15; }
+}
