@@ -855,3 +855,13 @@ button:hover {
 .about-art span { font-size: 20px; }
 .coulmn2 { width: 100%; align-items: stretch; }
 .about-us-cont-flex { align-items: center; }
+
+/* About two-column balance */
+.about-us-cont-flex { display: flex; gap: 34px; align-items: flex-start; }
+.coulmn2 { width: 48%; flex: 0 0 48%; align-items: stretch; }
+.coulmn3 { flex: 1 1 auto; width: auto; min-width: 0; }
+.about-art { min-height: 200px; }
+.about-art-2 { min-height: 140px; }
+@media (max-width: 766px) {
+  .coulmn2 { flex-basis: 100%; width: 100%; }
+}
