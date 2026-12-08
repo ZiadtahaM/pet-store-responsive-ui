@@ -1,336 +1,320 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
-    <title>paws'n Play - Pet Store Demo</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
-  </head>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>باوز آند بلاي | متجر وصالون عناية للحيوانات الأليفة في الرياض</title>
+<meta name="description" content="باوز آند بلاي: متجر مستلزمات وصالون عناية للحيوانات الأليفة في الرياض. حمّام وحلاقة بمواعيد، طعام مختار، وتوصيل داخل الحي.">
+<meta property="og:title" content="باوز آند بلاي | كل اللي يحتاجه حيوانك">
+<meta property="og:description" content="صالون عناية بمواعيد، طعام ومستلزمات مختارة، وتوصيل داخل الحي.">
+<meta property="og:image" content="img/hero-pet.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2312655f'/%3E%3Ccircle cx='12' cy='12' r='2.6' fill='%23fffaf3'/%3E%3Ccircle cx='20' cy='12' r='2.6' fill='%23fffaf3'/%3E%3Ccircle cx='9' cy='19' r='2.2' fill='%23fffaf3'/%3E%3Ccircle cx='23' cy='19' r='2.2' fill='%23fffaf3'/%3E%3Cpath d='M16 16c3 0 5 2.4 5 5s-2 3.4-5 3.4S11 23.4 11 21s2-5 5-5Z' fill='%23fffaf3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#care">تجاوز إلى خدمات العناية</a>
 
-  <body>
-      <div style="background:#fef3c7;color:#78350f;text-align:center;font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.3px;padding:8px 14px;text-transform:uppercase;">Demo storefront &middot; paws'n Play is a fictional shop &middot; sample content</div>
-      <header class="herosection">
-        <div class="container">  <nav class="navbar">
-            <div class="logo">
-           <i class="fas fa-paw"></i>paws'n Play
-            </div>
-            <ul class="nav-links">
-              <li><a href="#products">shop</a></li>
-              <li><a href="#services">services</a></li>
-              <li><a href="#about">about us</a></li>
-              <li><a href="#blog">Blog</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="nav-buttons">
-              <button class="nav-btn">
-                <i class="fas fa-rocket"></i>
-                Get Started
-              </button>
-            </div>
-          </nav>
-                <div class="herocontent">
-          <h1>Pawsitively perfect:<br />everything your pet needs</h1>
-          <p style="color: aliceblue">
-            Food, grooming, walking and supplies for the pets who run your
-            house. Browse the shop, book a groomer, or come say hello.
-          </p>
-          <div class="btn-group">
-            <button class="hero-btn">
-              <i class="fas fa-shopping-cart"></i>
-              Shop Now
-            </button>
-          </div>
+<header class="head" id="top">
+  <div class="wrap head-in">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="38" height="38"><circle cx="14" cy="14" r="3.6" fill="#12655f"/><circle cx="26" cy="14" r="3.6" fill="#12655f"/><circle cx="9" cy="23" r="3" fill="#12655f"/><circle cx="31" cy="23" r="3" fill="#12655f"/><path d="M20 19c4 0 7 3.4 7 7s-3 4.4-7 4.4-7-.8-7-4.4 3-7 7-7Z" fill="#12655f"/></svg>
+      </span>
+      <span class="logo-txt"><strong>باوز آند بلاي</strong><small>paws'n Play</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#care">العناية</a>
+      <a href="#shop">المتجر</a>
+      <a href="#services">الخدمات</a>
+      <a href="#book">احجز</a>
+      <a href="#visit">الموقع</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-wa btn-sm" href="https://wa.me/966500000000" target="_blank" rel="noopener">واتساب</a>
+      <a class="btn btn-primary btn-sm" href="#book">احجز موعد</a>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="kicker">حي الياسمين، الرياض</p>
+        <h1>كل اللي يحتاجه حيوانك،<br><em>تحت سقف واحد</em></h1>
+        <p class="lede">صالون عناية بمواعيد محددة، طعام ومستلزمات نجرّبها قبل ما نبيعها، وفريق يعرف اسم حيوانك قبل ما تدخل.</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary btn-lg" href="#book">احجز موعد عناية</a>
+          <a class="btn btn-ghost btn-lg" href="#shop">تصفّح المتجر</a>
         </div>
+        <ul class="hero-badges">
+          <li><span class="dot"></span>مواعيد بدون انتظار</li>
+          <li><span class="dot"></span>توصيل داخل الحي</li>
+          <li><span class="dot"></span>دفع عند الاستلام</li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <div class="blob"></div>
+        <img src="img/hero-pet.jpg" width="960" height="640" alt="كلب جولدن ريتريفر يبتسم" fetchpriority="high">
+        <div class="hero-card">
+          <strong>باقة العناية الشاملة</strong>
+          <span>حمّام · حلاقة · أظافر · أذن</span>
+          <b>٢٤٠ ر.س</b>
         </div>
-  
-        
-      </header>
+      </div>
+    </div>
+  </section>
 
-      <main>
-       
-          <div class="shop-section" id="products">
-        <div class="container">    <i class="fas fa-paw"></i>
-            <h2 class="border-bottom">shop</h2>
-            <h1>Featured products</h1>
-            <input type="text" placeholder="search" />
-            <div class="menu-linkks-cont">
-              <ul>
-                <li>random</li>
-                <li>cat</li>
-                <li>dogs</li>
-                <li>fish</li>
-                <li>birds</li>
-              </ul>
-            </div>
-            <div class="imgs-container">
-              <div class="shop-item">
-              <div class="item-art art-1"><i class="fas fa-bone"></i></div>
-                  <div class="item-overlay"><h3>Premium Dog Food</h3>
-                  <p>$24.99</p>
-                  <button class="add-to-cart">Add to Cart</button></div>
-                </div>
-             
-              <div class="shop-item">
-              <div class="item-art art-2"><i class="fas fa-cat"></i></div>
-                <div class="item-overlay">
-                  <h3>Interactive Cat Toy</h3>
-                  <p>$12.99</p>
-                  <button class="add-to-cart">Add to Cart</button>
-                </div>
-              </div>
-              <div class="shop-item ">
-              <div class="item-art art-3"><i class="fas fa-bed"></i></div>
-                <div class="item-overlay ">
-                  <h3>Comfortable Pet Bed</h3>
-                  <p>$39.99</p>
-                  <button class="add-to-cart">Add to Cart</button>
-                </div>
-              </div>
-               </div>
-            </div>
-
-            <div class="shop-btn">
-              <button class="view-more-btn">
-                <i class="fas fa-eye"></i>
-                View More
-              </button>
-            </div></div>
+  <section class="care" id="care">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">صالون العناية</p>
+        <h2>موعد محدد، وحيوانك مرتاح</h2>
+        <p class="sec-sub">نشتغل بموعد واحد لكل حيوان، بدون أقفاص انتظار. الأسعار حسب حجم الحيوان وحالة الفرو، والسعر النهائي يُأكَّد عند الحجز.</p>
+      </div>
+      <div class="care-grid">
+        <article class="care-card">
+          <img src="img/grooming.jpg" width="800" height="600" alt="كلب صغير أثناء الحمّام" loading="lazy">
+          <div class="care-body">
+            <div class="row"><h3>حمّام وتجفيف</h3><span class="price">٩٠ ر.س</span></div>
+            <p>شامبو حسب نوع الفرو، تجفيف كامل، وتمشيط. ٤٥ دقيقة للقطط والكلاب الصغيرة.</p>
           </div>
+        </article>
+        <article class="care-card">
+          <img src="img/puppy.jpg" width="800" height="600" alt="جرو صغير" loading="lazy">
+          <div class="care-body">
+            <div class="row"><h3>حلاقة كاملة</h3><span class="price">١٨٠ ر.س</span></div>
+            <p>حلاقة بالمقص أو الماكينة حسب طلبك، مع تنظيف الأذن وتقليم الأظافر. ساعة ونصف تقريبًا.</p>
+          </div>
+        </article>
+        <article class="care-card">
+          <img src="img/cat.jpg" width="800" height="600" alt="قطة منزلية" loading="lazy">
+          <div class="care-body">
+            <div class="row"><h3>باقة العناية الشاملة</h3><span class="price">٢٤٠ ر.س</span></div>
+            <p>حمّام، حلاقة، تقليم أظافر، تنظيف أذن، وعطر خفيف. الخيار الأشهر قبل المناسبات والزيارات.</p>
+          </div>
+        </article>
+      </div>
+      <ul class="care-notes">
+        <li><b>تقليم أظافر</b> ٣٥ ر.س</li>
+        <li><b>تنظيف أذن</b> ٣٠ ر.س</li>
+        <li><b>تنظيف أسنان</b> ٦٠ ر.س</li>
+        <li><b>إزالة تشابك الفرو</b> من ٨٠ ر.س</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="wrap shop-in">
+      <div class="shop-copy">
+        <p class="kicker">المتجر</p>
+        <h2>نبيع اللي نستخدمه في الصالون</h2>
+        <p>ما نعرض على الرف إلا منتج جرّبناه على حيوانات الصالون أو استخدمه فريق العناية. إذا ما ناسب حيوانك، رجّعه خلال ٧ أيام بفاتورتك.</p>
+        <div class="shop-cta">
+          <a class="btn btn-primary" href="#book">اسأل عن منتج</a>
+          <a class="btn btn-ghost" href="https://wa.me/966500000000" target="_blank" rel="noopener">اطلب توصيل</a>
         </div>
-
-        <div class="services-section" id="services">
-          <div class="container">
-            <div class="service-header">
-              <i class="fas fa-paw"></i>
-              <h3>Services</h3>
-            </div>
-
-            <div class="parent">
-                <!-- Column 1: Grooming & Veterinary -->
-                <div class="column">
-                    <div class="services-card">
-                        <div class="overlay-layer">
-                            <h3>Grooming</h3>
-                            <p>Professional pet grooming services for all breeds</p>
-                        </div>
-                     <div class="svc-art svc-a"><i class="fas fa-scissors"></i></div>
-                        <div class="overlaytxt">Grooming</div>
-                    </div>
-                    <div class="services-card">
-                        <div class="overlay-layer">
-                            <h3>Veterinary</h3>
-                            <p>Complete veterinary care from experienced professionals</p>
-                        </div>
-                    <div class="svc-art svc-b"><i class="fas fa-stethoscope"></i></div>
-                        <div class="overlaytxt">Veterinary</div>
-                    </div>
-                </div>
-
-                <!-- Column 2: Boarding & Training -->
-                <div class="column">
-                    <div class="services-card">
-                        <div class="overlay-layer">
-                            <h3>Boarding</h3>
-                            <p>Safe and comfortable boarding for your pets</p>
-                        </div>
-                        <div class="svc-art svc-c"><i class="fas fa-house"></i></div>
-                        <div class="overlaytxt">Boarding</div>
-                    </div>
-                    <div class="services-card">
-                        <div class="overlay-layer">
-                            <h3>Training</h3>
-                            <p>Professional training programs for all skill levels</p>
-                        </div>
-                       <div class="svc-art svc-d"><i class="fas fa-graduation-cap"></i></div>
-                        <div class="overlaytxt">Training</div>
-                    </div>
-                </div>
-
-                <!-- Column 3: Adoption -->
-                <div class="column">
-                    <div class="services-card tall">
-                        <div class="overlay-layer">
-                            <h3>Adoption</h3>
-                            <p>Find your perfect companion through our adoption program</p>
-                        </div>
-                        <div class="svc-art svc-f"><i class="fas fa-heart"></i></div>
-                        <div class="overlaytxt">Adoption</div>
-                    </div>
-                </div>
-            </div>
-
-          </div>
+        <p class="shop-note">التوصيل داخل حي الياسمين والأحياء المجاورة، ٢٠ ر.س، ومجاني للطلبات فوق ٢٠٠ ر.س.</p>
+      </div>
+      <div class="shop-lists">
+        <div class="shop-list">
+          <h3>طعام ومكافآت</h3>
+          <ul>
+            <li><span>طعام جاف للكلاب الصغيرة (٢ كجم)</span><b>١٤٥ ر.س</b></li>
+            <li><span>طعام جاف للقطط (١.٥ كجم)</span><b>١٢٠ ر.س</b></li>
+            <li><span>معلبات لحم دجاج (٦ حبات)</span><b>٦٥ ر.س</b></li>
+            <li><span>مكافآت تدريب (٢٠٠ غرام)</span><b>٢٨ ر.س</b></li>
+          </ul>
         </div>
-        <div class="about-us-section" id="about">
-        <div class="container">   <div class="about-us-header">
-       <i class="fas fa-paw"></i>
-            <h3>about us</h3>
-          </div>
-          <div class="about-us-cont-flex">
-            <div class="coulmn2">
-              <div class="about-us-img-container ">
-                <div class="about-art"><i class="fas fa-paw"></i><span>paws'n Play</span></div>
-                <div class="img2"><div class="about-art about-art-2"><i class="fas fa-dog"></i></div></div>
-              </div>
-            </div>
-            <div class="coulmn3">
-              <p>
-                We started paws'n Play because buying pet food here meant three
-                stops and a lot of guesswork. Now it is one counter: food that
-                suits the animal in front of you, a groomer who remembers which
-                dogs hate the dryer, and a walker who sends you a photo halfway
-                round the block.
-              </p>
-            </div>
-          </div></div>
+        <div class="shop-list">
+          <h3>مستلزمات وعناية</h3>
+          <ul>
+            <li><span>شامبو طبي للفرو الحسّاس</span><b>٥٥ ر.س</b></li>
+            <li><span>فرشاة تمشيط للقطط</span><b>٤٠ ر.س</b></li>
+            <li><span>لعبة تفريش أسنان مطاطية</span><b>٣٥ ر.س</b></li>
+            <li><span>سرير قطيفة قابل للغسل</span><b>١٩٠ ر.س</b></li>
+          </ul>
         </div>
-        <div class="our-team" id="team">
-       <div class="container">   <div class="our-team-header">
-         <i class="fas fa-paw"></i>
-            <h3>our team</h3>
-          </div>
-          <div class="content-section1 ">
-            <div class="card">
-              <div class="team-avatar">OM</div>
-              <h2>Omar Mansour</h2>
-              <h6>Groomer</h6>
-              <div class="linkssocial">
-                <i class="fab fa-facebook-f"></i>
-                <i class="fab fa-twitter"></i>
-                <i class="fab fa-instagram"></i>
-                <i class="fab fa-linkedin-in"></i>
-              </div>
-            </div>
-            <div class="card">
-              <div class="team-avatar">LN</div>
-              <h2>Layla Nabil</h2>
-              <h6>Shop manager</h6>
-              <div class="linkssocial">
-                <i class="fab fa-facebook-f"></i>
-                <i class="fab fa-twitter"></i>
-                <i class="fab fa-instagram"></i>
-                <i class="fab fa-linkedin-in"></i>
-              </div>
-            </div>
-            <div class="card">
-              <div class="team-avatar">YK</div>
-              <h2>Youssef Kamal</h2>
-              <h6>Walker & boarding</h6>
-              <div class="linkssocial">
-                <i class="fab fa-facebook-f"></i>
-                <i class="fab fa-twitter"></i>
-                <i class="fab fa-instagram"></i>
-                <i class="fab fa-linkedin-in"></i>
-              </div>
-            </div>
-            <div class="card">
-              <div class="team-avatar">HS</div>
-              <h2>Hana Sabry</h2>
-              <h6>Adoption lead</h6>
-              <div class="linkssocial">
-                <i class="fab fa-facebook-f"></i>
-                <i class="fab fa-twitter"></i>
-                <i class="fab fa-instagram"></i>
-                <i class="fab fa-linkedin-in"></i>
-              </div>
-            </div>
-          </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">خدمات أخرى</p>
+        <h2>أكثر من متجر</h2>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <img src="img/play.jpg" width="800" height="600" alt="كلبان يلعبان في الحديقة" loading="lazy">
+          <h3>تدريب أساسي</h3>
+          <p>أربع جلسات أسبوعية: الجلوس، الحضور عند النداء، والمشي مع الرباط. للجراء من ٤ أشهر.</p>
+          <span class="svc-price">٤٠٠ ر.س / ٤ جلسات</span>
+        </article>
+        <article class="svc">
+          <img src="img/cats.jpg" width="800" height="600" alt="قطتان في البيت" loading="lazy">
+          <h3>إقامة يومية</h3>
+          <p>غرفة مستقلة لكل حيوان، مع مواعيد طعام مكتوبة من صاحب الحيوان، وتقرير صورة يوميًا.</p>
+          <span class="svc-price">٩٥ ر.س / ليلة</span>
+        </article>
+        <article class="svc">
+          <img src="img/cat-black.jpg" width="800" height="600" alt="قطة سوداء" loading="lazy">
+          <h3>زيارة منزلية</h3>
+          <p>زيارة داخل الرياض: طعام، ماء، تنظيف الصندوق، ولعب نصف ساعة. مناسبة للسفر القصير.</p>
+          <span class="svc-price">٧٠ ر.س / زيارة</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap why-in">
+      <div>
+        <p class="kicker">ليش باوز آند بلاي</p>
+        <h2>أربع أشياء نلتزم فيها</h2>
+      </div>
+      <ul class="why-list">
+        <li><b>موعد لكل حيوان</b><span>بدون أقفاص انتظار ولا ازدحام. موعدك يبدأ في وقته.</span></li>
+        <li><b>سعر قبل البدء</b><span>نقول لك السعر النهائي على واتساب قبل الحجز، بدون إضافات بعد الخدمة.</span></li>
+        <li><b>إحالة للطبيب عند الحاجة</b><span>إذا لاحظنا شيئًا صحيًا نوقف الخدمة ونحوّلك لعيادة بيطرية شريكة.</span></li>
+        <li><b>منتجات مجرّبة</b><span>ما نبيع منتجًا ما استخدمناه على حيوانات الصالون أولًا.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap book-in">
+      <div class="book-copy">
+        <p class="kicker">الحجز</p>
+        <h2>احجز موعد أو اسأل عن منتج</h2>
+        <p>اكتب التفاصيل ونجهّز لك رسالة واتساب جاهزة. نرد بالتأكيد والسعر خلال ساعة من أوقات الدوام.</p>
+        <ul class="book-points">
+          <li>مواعيد الصالون: السبت إلى الخميس، من ١٠ صباحًا إلى ٩ مساءً</li>
+          <li>إلغاء أو تعديل مجاني قبل ٤ ساعات من الموعد</li>
+          <li>الدفع عند الاستلام أو تحويل</li>
+        </ul>
+      </div>
+      <form class="form" id="book-form" novalidate>
+        <div class="field">
+          <label for="name">اسمك</label>
+          <input id="name" name="name" type="text" autocomplete="name" required placeholder="مثال: نورة القحطاني">
+          <small class="err" data-err="name"></small>
         </div>
-        <div class="our-blog-section" id="blog">
-        <div class="container">  <div class="our-blog-header">
-        <i class="fas fa-paw"></i>
-            <h3>blog</h3>
-          </div>
-          <div class="our-blog-flex-container">
-            <div class="row">
-              <div class="coulmnn">
-                <div class="blog-art"><i class="fas fa-store"></i><span>Behind the counter</span></div>
-              </div>
-              <div class="coulmnn"><h3>How the shop runs</h3><p>A small team, a short list of products we actually stand behind, and a groomer who books by appointment so no animal waits in a cage. Walk-ins are welcome for food and supplies.</p><h5>What is next</h5><p>A second grooming room and a proper delivery window for the neighbourhood.</p><a class="read-more-btn" href="https://github.com/ZiadtahaM/pet-store-responsive-ui#readme" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;">
-                <i class="fas fa-book-open"></i>
-                How this was built
-              </a></div>
-            </div>
-          </div></div>
+        <div class="field">
+          <label for="phone">رقم الجوال</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="05XXXXXXXX">
+          <small class="err" data-err="phone"></small>
         </div>
-        <footer class="footer">
-          <div class="container">
-            <div class="footer-content">
-              <div class="footer-section">
-                <div class="footer-logo">
-                  <h3>paws'n Play</h3>
-                  <p>
-                    Food, grooming, walking and supplies for the pets who run
-                    your house. This is a demo storefront built to show the
-                    layout and interactions - it is not a real shop.
-                  </p>
-                </div>
-                <div class="social-links">
-                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-facebook"></i></a>
-                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-twitter"></i></a>
-                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-instagram"></i></a>
-                  <a href="#" aria-label="demo social link"><i class="fa-brands fa-linkedin"></i></a>
-                </div>
-              </div>
+        <div class="field">
+          <label for="pet">نوع الحيوان</label>
+          <select id="pet" name="pet" required>
+            <option value="">اختر</option>
+            <option>كلب صغير</option>
+            <option>كلب متوسط أو كبير</option>
+            <option>قطة</option>
+            <option>حيوان آخر</option>
+          </select>
+          <small class="err" data-err="pet"></small>
+        </div>
+        <div class="field">
+          <label for="service">الخدمة</label>
+          <select id="service" name="service" required>
+            <option value="">اختر</option>
+            <option>حمّام وتجفيف</option>
+            <option>حلاقة كاملة</option>
+            <option>باقة العناية الشاملة</option>
+            <option>تدريب</option>
+            <option>إقامة يومية</option>
+            <option>زيارة منزلية</option>
+            <option>سؤال عن منتج</option>
+          </select>
+          <small class="err" data-err="service"></small>
+        </div>
+        <div class="field field-wide">
+          <label for="when">اليوم والوقت المفضل</label>
+          <input id="when" name="when" type="text" required placeholder="مثال: الخميس بعد العصر">
+          <small class="err" data-err="when"></small>
+        </div>
+        <div class="field field-wide">
+          <label for="notes">تفاصيل عن حيوانك</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="النوع، العمر، وأي حساسية أو سلوك يحتاج انتباه"></textarea>
+        </div>
+        <div class="form-foot field-wide">
+          <button class="btn btn-primary btn-lg" type="submit">جهّز رسالة الحجز</button>
+          <p class="form-note">نجهّز رسالة واتساب فيها طلبك، وترسلها بضغطة واحدة.</p>
+        </div>
+        <div class="form-ok field-wide" id="form-ok" role="status" hidden>
+          <strong>جاهز للإرسال</strong>
+          <p>فتحنا واتساب برسالة فيها طلبك. إذا ما فتح، اضغط الزر:</p>
+          <a class="btn btn-wa" id="wa-send" href="#" target="_blank" rel="noopener">افتح واتساب</a>
+        </div>
+      </form>
+    </div>
+  </section>
 
-              <div class="footer-section">
-                <h4>Shop</h4>
-                <ul class="footer-links">
-                  <li><a href="#products">Dog food</a></li>
-                  <li><a href="#products">Cat food</a></li>
-                  <li><a href="#products">Treats</a></li>
-                  <li><a href="#products">Toys</a></li>
-                  <li><a href="#products">Beds &amp; crates</a></li>
-                  <li><a href="#products">Collars &amp; leads</a></li>
-                </ul>
-              </div>
+  <section class="visit" id="visit">
+    <div class="wrap visit-in">
+      <div>
+        <p class="kicker">الموقع والدوام</p>
+        <h2>تعال زورنا</h2>
+        <dl class="facts">
+          <div><dt>العنوان</dt><dd>الرياض، حي الياسمين، طريق أنس بن مالك، بجانب حديقة الحي</dd></div>
+          <div><dt>الدوام</dt><dd>السبت إلى الخميس: من ١٠ صباحًا إلى ٩ مساءً<br>الجمعة: من ٤ عصرًا إلى ٩ مساءً</dd></div>
+          <div><dt>واتساب</dt><dd><a href="https://wa.me/966500000000" target="_blank" rel="noopener"><bdi dir="ltr">+966 50 000 0000</bdi></a></dd></div>
+        </dl>
+        <a class="link-arrow" href="https://maps.google.com/?q=Al+Yasmin+Riyadh" target="_blank" rel="noopener">افتح الموقع في الخرائط</a>
+      </div>
+      <div class="visit-note">
+        <h3>أول زيارة؟</h3>
+        <p>تعال بدون موعد للتعرف على المكان والأسعار. العناية تحتاج حجزًا مسبقًا عشان نضمن لك موعدًا في الوقت اللي يناسبك.</p>
+        <a class="btn btn-primary" href="#book">احجز موعدك الأول</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-              <div class="footer-section">
-                <h4>Services</h4>
-                <ul class="footer-links">
-                  <li><a href="#services">Grooming</a></li>
-                  <li><a href="#services">Dog walking</a></li>
-                  <li><a href="#services">Boarding</a></li>
-                  <li><a href="#services">Adoption help</a></li>
-                  <li><a href="#about">About us</a></li>
-                  <li><a href="#team">Our team</a></li>
-                </ul>
-              </div>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <strong>باوز آند بلاي</strong>
+      <p>متجر وصالون عناية للحيوانات الأليفة في الرياض. موقع تجريبي لعرض التصميم: الأسماء والأسعار وأرقام التواصل للعرض فقط، ولا يوجد متجر فعلي.</p>
+    </div>
+    <div>
+      <h4>المتجر</h4>
+      <ul>
+        <li><a href="#shop">طعام ومكافآت</a></li>
+        <li><a href="#shop">مستلزمات</a></li>
+        <li><a href="#services">إقامة وتدريب</a></li>
+        <li><a href="#care">الصالون</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>الموقع</h4>
+      <ul>
+        <li><a href="#visit">العنوان والدوام</a></li>
+        <li><a href="#book">الحجز</a></li>
+        <li><a href="credits.html">مصادر الصور</a></li>
+        <li><a href="https://ziadtaham.github.io/ziad-taha-portfolio/" target="_blank" rel="noopener">تصميم وتطوير: زياد طه</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 باوز آند بلاي — نموذج تجريبي</span>
+    <span>الرياض، المملكة العربية السعودية</span>
+  </div>
+</footer>
 
-              <div class="footer-section" id="contact">
-                <h4>Contact</h4>
-                <div class="footer-contact">
-                  <p><i class="fa-solid fa-circle-info"></i> Demo storefront - nothing here takes orders or sends messages.</p>
-                  <p><i class="fa-solid fa-code"></i> Built by <a href="https://ziadtaham.github.io/ziad-taha-portfolio/" target="_blank" rel="noopener">Ziad Taha</a></p>
-                  <p><i class="fa-brands fa-github"></i> <a href="https://github.com/ZiadtahaM/pet-store-responsive-ui" target="_blank" rel="noopener">Source on GitHub</a></p>
-                </div>
-              </div>
-            </div>
+<div class="mobile-bar">
+  <a class="btn btn-primary" href="#book">احجز موعد</a>
+  <a class="btn btn-wa" href="https://wa.me/966500000000" target="_blank" rel="noopener">واتساب</a>
+</div>
 
-            <div class="footer-bottom">
-              <div class="footer-bottom-content">
-                <p>&copy; 2026 paws'n Play - demo project. Fictional shop, sample content.</p>
-                <div class="footer-bottom-links">
-                  <a href="#">Privacy Policy</a>
-                  <a href="#">Terms of Service</a>
-                  <a href="#">Cookie Policy</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </footer>
-      </main>
-  
-  </body>
+<script src="script.js"></script>
+</body>
 </html>
